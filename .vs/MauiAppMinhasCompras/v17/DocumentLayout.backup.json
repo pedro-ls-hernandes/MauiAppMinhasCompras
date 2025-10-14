@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|c:\\users\\notefatec\\desktop\\maui\\mauiappminhascompras\\views\\novoproduto.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|solutionrelative:views\\novoproduto.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|c:\\users\\notefatec\\desktop\\maui\\mauiappminhascompras\\views\\editarproduto.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|solutionrelative:views\\editarproduto.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|c:\\users\\notefatec\\desktop\\maui\\mauiappminhascompras\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|c:\\users\\notefatec\\desktop\\maui\\mauiappminhascompras\\views\\listaprodutos.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|solutionrelative:views\\listaprodutos.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|c:\\users\\notefatec\\desktop\\maui\\mauiappminhascompras\\views\\listaprodutos.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|solutionrelative:views\\listaprodutos.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|c:\\users\\notefatec\\desktop\\maui\\mauiappminhascompras\\helpers\\sqlitedatabasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|solutionrelative:helpers\\sqlitedatabasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|c:\\users\\notefatec\\desktop\\maui\\mauiappminhascompras\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|solutionrelative:models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|c:\\users\\notefatec\\desktop\\maui\\mauiappminhascompras\\views\\novoproduto.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6B3503D-B6D4-40C4-9701-74F37A9CEA29}|MauiAppMinhasCompras.csproj|solutionrelative:views\\novoproduto.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NovoProduto.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Views\\NovoProduto.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\NovoProduto.xaml.cs",
+              "ToolTip": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Views\\NovoProduto.xaml.cs*",
+              "RelativeToolTip": "Views\\NovoProduto.xaml.cs*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T13:02:37.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NovoProduto.xaml",
+              "DocumentMoniker": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Views\\NovoProduto.xaml",
+              "RelativeDocumentMoniker": "Views\\NovoProduto.xaml",
+              "ToolTip": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Views\\NovoProduto.xaml*",
+              "RelativeToolTip": "Views\\NovoProduto.xaml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-13T13:01:44.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditarProduto.xaml",
+              "DocumentMoniker": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Views\\EditarProduto.xaml",
+              "RelativeDocumentMoniker": "Views\\EditarProduto.xaml",
+              "ToolTip": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Views\\EditarProduto.xaml",
+              "RelativeToolTip": "Views\\EditarProduto.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-13T13:01:29.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListaProdutos.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Views\\ListaProdutos.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ListaProdutos.xaml.cs",
+              "ToolTip": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Views\\ListaProdutos.xaml.cs",
+              "RelativeToolTip": "Views\\ListaProdutos.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:52:01.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ListaProdutos.xaml",
+              "DocumentMoniker": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Views\\ListaProdutos.xaml",
+              "RelativeDocumentMoniker": "Views\\ListaProdutos.xaml",
+              "ToolTip": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Views\\ListaProdutos.xaml",
+              "RelativeToolTip": "Views\\ListaProdutos.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-13T12:51:54.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:20:59.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SQLiteDatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Helpers\\SQLiteDatabaseHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\SQLiteDatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Helpers\\SQLiteDatabaseHelper.cs",
+              "RelativeToolTip": "Helpers\\SQLiteDatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T11:35:10.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Models\\Produto.cs",
+              "RelativeDocumentMoniker": "Models\\Produto.cs",
+              "ToolTip": "C:\\Users\\notefatec\\Desktop\\maui\\MauiAppMinhasCompras\\Models\\Produto.cs",
+              "RelativeToolTip": "Models\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T11:20:45.573Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
